@@ -1,0 +1,8 @@
+{
+  "$schema":"https://openapi.vercel.sh/vercel.json",
+  "framework":null,
+  "outputDirectory":"public",
+  "buildCommand":"npm run build",
+  "functions":{"api/site.js":{"includeFiles":"lib/**","maxDuration":60}},
+  "routes":[{"handle":"filesystem"},{"src":"/(.*)","dest":"/api/site?__brexor=$1"}]
+}
