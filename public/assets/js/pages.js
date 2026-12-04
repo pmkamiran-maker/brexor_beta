@@ -1,7 +1,7 @@
 const BrexorPages=(()=>{
   const I18N = {
     ru: {
-      home:'Главная', company:'Компания', mission:'Миссия', history:'История', production:'Производство', laboratory:'Лаборатория', trusted:'Нам доверяют', vacancies:'Вакансии', reviews:'Отзывы', documents:'Документы', marking:'Маркировка', products:'Продукция', oils:'Масла', greases:'Смазки', coolants:'Охлаждающие жидкости', catalog:'Каталог', analogs:'Аналоги', contract:'Контракт', partners:'Партнёры', advantages:'Наши преимущества', dealer:'Как стать дилером', marketing:'Маркетинговые материалы', press:'Пресс', news:'Новости', factoryPhotos:'Фотографии завода', clientPhotos:'Фотографии клиентов', contacts:'Контакты', warehouse:'Склады', quality:'Качество', downloads:'Загрузки', search:'Поиск', login:'Вход', register:'Регистрация', account:'Кабинет', admin:'Админ', logout:'Выход', switchAccount:'Сменить аккаунт', myAccount:'Мой кабинет', all:'Все', request:'Оставить заявку', order:'Заказать', learnMore:'Подробнее', datasheet:'TDS', download:'Скачать', submit:'Отправить', name:'ФИО', phone:'Телефон', email:'Почта', companyField:'Компания', city:'Адрес доставки / город', message:'Сообщение', consent:'Согласен на обработку данных для ответа на заявку.', submitOk:'Заявка сохранена.', noResults:'Ничего не найдено', results:'результатов', searchPlaceholder:'Поиск по продукту, вязкости, стандарту, применению или документу', category:'Категория', viscosity:'Вязкость', approvals:'Допуски / стандарты', application:'Применение', packaging:'Фасовка', features:'Ключевые свойства', related:'Похожие продукты', cookieText:'Мы используем обязательные cookie для языка, сессии, согласия и корректной работы форм. Аналитика подключается только после отдельной настройки.', accept:'Принять', decline:'Только необходимые', privacy:'Политика конфиденциальности', cookiePolicy:'Cookie-файлы', save:'Сохранить', upload:'Загрузить', edit:'Редактировать', delete:'Удалить', status:'Статус', media:'Медиа', settings:'Настройки', leads:'Заявки', exportCsv:'Выгрузить CSV', password:'Пароль', google:'Войти через Google', adminOnly:'Нужны права администратора.', route404:'Страница не найдена', heroTitle:'BREXOR INDUSTRIAL LUBRICANTS', heroLead:'Промышленные масла, пластичные смазки и технические жидкости для тяжёлой эксплуатации.', heroText:'Каталог для B2B-поставок: редукторы, гидравлика, двигатели, трансмиссии, компрессоры, цепи, судовое оборудование, автопарки и промышленность.', openCatalog:'Открыть каталог', productCount:'позиций', quickRequest:'Быстрая заявка', allDocs:'Все документы', noDocs:'Документы не найдены', accountText:'Личный кабинет клиента: заявки, документы и быстрый доступ к каталогу.', tdsNote:'Перед коммерческой публикацией замените демонстрационные TDS на утвержденные паспорта качества.', formProduct:'Интересующий продукт', owner:'Владелец бренда', technicalSelection:'Технический подбор', adminLoginNote:'', googleNotConfigured:'Google OAuth не настроен. Добавьте GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET и PUBLIC_BASE_URL в .env.', more:'Еще', cart:'Корзина', addToCart:'В корзину', selectedProducts:'Выбранные товары', quantity:'Количество', price:'Цена', total:'Итого', discount:'Скидка', remove:'Убрать', clearCart:'Очистить корзину', sendCart:'Отправить заявку по корзине', cartEmpty:'Корзина пока пустая', priceOnRequest:'Цена по запросу', continueShopping:'Добавить/заменить товар', sending:'Отправка...'
+      home:'Главная', company:'О компании', mission:'Миссия', history:'История', production:'Производство', laboratory:'Лаборатория', trusted:'С кем мы работаем', vacancies:'Вакансии', reviews:'Отзывы', documents:'Документы', marking:'Маркировка', products:'Продукция', oils:'Масла', greases:'Смазки', coolants:'Охлаждающие жидкости', catalog:'Каталог', analogs:'Аналоги', contract:'Контракт', partners:'Партнёры', advantages:'Наши преимущества', dealer:'Как стать дилером', marketing:'Маркетинговые материалы', press:'Пресс', news:'Новости', factoryPhotos:'Фотографии завода', clientPhotos:'Фотографии клиентов', contacts:'Контакты', warehouse:'Склады', quality:'Качество', downloads:'Загрузки', search:'Поиск', login:'Вход', register:'Регистрация', account:'Кабинет', admin:'Админ', logout:'Выход', switchAccount:'Сменить аккаунт', myAccount:'Мой кабинет', all:'Все', request:'Оставить заявку', order:'Заказать', learnMore:'Подробнее', datasheet:'TDS', download:'Скачать', submit:'Отправить', name:'ФИО', phone:'Телефон', email:'Почта', companyField:'Компания', city:'Адрес доставки / город', message:'Сообщение', consent:'Согласен на обработку данных для ответа на заявку.', submitOk:'Заявка сохранена.', noResults:'Ничего не найдено', results:'результатов', searchPlaceholder:'Поиск по продукту, вязкости, стандарту, применению или документу', category:'Категория', viscosity:'Вязкость', approvals:'Допуски / стандарты', application:'Применение', packaging:'Фасовка', features:'Ключевые свойства', related:'Похожие продукты', cookieText:'Мы используем обязательные cookie для языка, сессии, согласия и корректной работы форм. Аналитика подключается только после отдельной настройки.', accept:'Принять', decline:'Только необходимые', privacy:'Политика конфиденциальности', cookiePolicy:'Cookie-файлы', save:'Сохранить', upload:'Загрузить', edit:'Редактировать', delete:'Удалить', status:'Статус', media:'Медиа', settings:'Настройки', leads:'Заявки', exportCsv:'Выгрузить CSV', password:'Пароль', google:'Войти через Google', adminOnly:'Нужны права администратора.', route404:'Страница не найдена', heroTitle:'BREXOR INDUSTRIAL LUBRICANTS', heroLead:'Промышленные масла, пластичные смазки и технические жидкости для тяжёлой эксплуатации.', heroText:'Каталог для B2B-поставок: редукторы, гидравлика, двигатели, трансмиссии, компрессоры, цепи, судовое оборудование, автопарки и промышленность.', openCatalog:'Открыть каталог', productCount:'позиций', quickRequest:'Быстрая заявка', allDocs:'Все документы', noDocs:'Документы не найдены', accountText:'Личный кабинет клиента: заявки, документы и быстрый доступ к каталогу.', tdsNote:'Перед коммерческой публикацией замените демонстрационные TDS на утвержденные паспорта качества.', formProduct:'Интересующий продукт', owner:'Владелец бренда', technicalSelection:'Технический подбор', adminLoginNote:'', googleNotConfigured:'Google OAuth не настроен. Добавьте GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET и PUBLIC_BASE_URL в .env.', more:'Еще', cart:'Корзина', addToCart:'В корзину', selectedProducts:'Выбранные товары', quantity:'Количество', price:'Цена', total:'Итого', discount:'Скидка', remove:'Убрать', clearCart:'Очистить корзину', sendCart:'Отправить заявку по корзине', cartEmpty:'Корзина пока пустая', priceOnRequest:'Цена по запросу', continueShopping:'Добавить/заменить товар', sending:'Отправка...'
     },
     en: {
       home:'Home', company:'Company', mission:'Mission', history:'History', production:'Production', laboratory:'Laboratory', trusted:'Trusted by', vacancies:'Careers', reviews:'Reviews', documents:'Documents', marking:'Traceability', products:'Products', oils:'Oils', greases:'Greases', coolants:'Coolants', catalog:'Catalog', analogs:'Analogs', contract:'Contract', partners:'Partners', advantages:'Advantages', dealer:'Become a dealer', marketing:'Marketing materials', press:'Press', news:'News', factoryPhotos:'Factory photos', clientPhotos:'Client photos', contacts:'Contacts', warehouse:'Warehouses', quality:'Quality', downloads:'Downloads', search:'Search', login:'Login', register:'Register', account:'Account', admin:'Admin', logout:'Logout', switchAccount:'Switch account', myAccount:'My account', all:'All', request:'Send request', order:'Order', learnMore:'Details', datasheet:'TDS', download:'Download', submit:'Send', name:'Full name', phone:'Phone', email:'Email', companyField:'Company', city:'Delivery address / city', message:'Message', consent:'I agree to data processing for responding to this request.', submitOk:'Request saved.', noResults:'No results found', results:'results', searchPlaceholder:'Search product, viscosity, standard, application or document', category:'Category', viscosity:'Viscosity', approvals:'Approvals / standards', application:'Application', packaging:'Packaging', features:'Key features', related:'Related products', cookieText:'We use required cookies for language, session, consent and forms. Analytics is enabled only after configuration.', accept:'Accept', decline:'Required only', privacy:'Privacy policy', cookiePolicy:'Cookies', save:'Save', upload:'Upload', edit:'Edit', delete:'Delete', status:'Status', media:'Media', settings:'Settings', leads:'Leads', exportCsv:'Export CSV', password:'Password', google:'Continue with Google', adminOnly:'Admin rights are required.', route404:'Page not found', heroTitle:'BREXOR INDUSTRIAL LUBRICANTS', heroLead:'Industrial oils, greases and technical fluids for heavy-duty operation.', heroText:'B2B catalog for gear units, hydraulics, engines, transmissions, compressors, chains, marine equipment, fleets and industry.', openCatalog:'Open catalog', productCount:'items', quickRequest:'Quick request', allDocs:'All documents', noDocs:'No documents found', accountText:'Customer account: requests, documents and catalog access.', tdsNote:'Replace demo TDS with approved quality passports before commercial launch.', formProduct:'Product of interest', owner:'Brand owner', technicalSelection:'Technical selection', adminLoginNote:'', googleNotConfigured:'Google OAuth is not configured. Add GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET and PUBLIC_BASE_URL to .env.', more:'More', cart:'Cart', addToCart:'Add to cart', selectedProducts:'Selected products', quantity:'Quantity', price:'Price', total:'Total', discount:'Discount', remove:'Remove', clearCart:'Clear cart', sendCart:'Send cart request', cartEmpty:'Cart is empty', priceOnRequest:'Price on request', continueShopping:'Add/replace item', sending:'Sending...'
@@ -33,399 +33,286 @@ const BrexorPages=(()=>{
   "about": {
     "title": {
       "ru": "О компании",
-      "en": "Company",
-      "tr": "Şirket"
+      "en": "About BREXOR",
+      "tr": "BREXOR hakkında"
     },
     "lead": {
-      "ru": "BREXOR — B2B-бренд смазочных материалов для промышленности, транспорта, сервиса и контрактных поставок.",
-      "en": "BREXOR is a B2B lubricant brand for industry, transport, service and contract supply.",
-      "tr": "BREXOR sanayi, taşımacılık, servis ve sözleşmeli tedarik için B2B yağlayıcı markasıdır."
+      "ru": "Редуктор в цехе, двигатель грузовика и гидравлика крана работают под разной нагрузкой. В BREXOR мы начинаем подбор масла с вопроса о вашей технике.",
+      "en": "A workshop gearbox, a truck engine and a crane’s hydraulics each carry a different load. At BREXOR we start by asking about your equipment.",
+      "tr": "Bir atölye redüktörü, kamyon motoru ve vinç hidroliği farklı yükler altında çalışır. BREXOR’da yağ seçimine ekipmanınızı tanıyarak başlarız."
     },
-    "sections": [
-      [
-        {
-          "ru": "Ассортимент",
-          "en": "Range",
-          "tr": "Ürün gamı"
-        },
-        {
-          "ru": "Каталог включает масла, пластичные смазки и технические жидкости с подбором по категории, вязкости, стандартам и области применения.",
-          "en": "The catalog includes oils, greases and technical fluids selected by category, viscosity, standards and application area.",
-          "tr": "Katalog; kategori, viskozite, standartlar ve uygulama alanına göre seçilen yağlar, gresler ve teknik sıvıları içerir."
-        }
-      ],
-      [
-        {
-          "ru": "B2B-поставка",
-          "en": "B2B supply",
-          "tr": "B2B tedarik"
-        },
-        {
-          "ru": "Формы заявок фиксируются в админ-панели, доступны статусы и CSV-выгрузка для отдела продаж.",
-          "en": "Request forms are recorded in the admin panel with statuses and CSV export for the sales team.",
-          "tr": "Talep formları admin panelinde kaydedilir; satış ekibi için durumlar ve CSV dışa aktarımı mevcuttur."
-        }
-      ],
-      [
-        {
-          "ru": "Документы",
-          "en": "Documents",
-          "tr": "Belgeler"
-        },
-        {
-          "ru": "На сайте есть раздел TDS, SDS, сертификатов, учебных материалов и маркетинговых файлов.",
-          "en": "The site includes TDS, SDS, certificates, training materials and marketing files.",
-          "tr": "Sitede TDS, SDS, sertifikalar, eğitim materyalleri ve pazarlama dosyaları bölümü bulunur."
-        }
-      ]
-    ]
+    "image": "/assets/images/company/about.webp",
+    "sections": []
   },
   "mission": {
     "title": {
-      "ru": "Миссия",
-      "en": "Mission",
-      "tr": "Misyon"
+      "ru": "Зачем мы работаем",
+      "en": "Why we do this",
+      "tr": "Amacımız"
     },
     "lead": {
-      "ru": "Повышать надежность техники через правильный подбор смазочных материалов и доступную техническую поддержку.",
-      "en": "To improve equipment reliability through proper lubricant selection and accessible technical support.",
-      "tr": "Doğru yağlayıcı seçimi ve erişilebilir teknik destekle ekipman güvenilirliğini artırmak."
+      "ru": "Механику важно знать, что заливать при следующем обслуживании и почему. Наша задача — сделать выбор понятным.",
+      "en": "A mechanic needs to know which lubricant to use at the next service and why. We want that choice to be clear.",
+      "tr": "Bir teknisyenin bir sonraki bakımda hangi yağı neden kullanacağını bilmesi gerekir. Amacımız bu seçimi kolaylaştırmak."
     },
+    "image": "/assets/images/company/mission.webp",
     "sections": [
       [
         {
-          "ru": "Надежность",
-          "en": "Reliability",
-          "tr": "Güvenilirlik"
+          "ru": "С чего начать",
+          "en": "Where to start",
+          "tr": "İlk adım"
         },
         {
-          "ru": "Снижение износа, защита от коррозии, стабильная вязкость и контроль чистоты рабочей жидкости.",
-          "en": "Reduced wear, corrosion protection, stable viscosity and cleanliness control of the working fluid.",
-          "tr": "Aşınmanın azaltılması, korozyon koruması, stabil viskozite ve çalışma sıvısı temizliğinin kontrolü."
+          "ru": "Назовите модель узла и масло, которое используете сейчас. Опишите нагрузку и температуру в работе.",
+          "en": "Tell us the component model and the oil you use today, along with its operating load and temperature.",
+          "tr": "Parçanın modelini ve kullandığınız yağı belirtin. Çalışma yükünü ve sıcaklığını anlatın."
         }
       ],
       [
         {
-          "ru": "Подбор",
-          "en": "Selection",
-          "tr": "Seçim"
+          "ru": "Что сверить",
+          "en": "What to compare",
+          "tr": "Neleri karşılaştırmalı"
         },
         {
-          "ru": "Подбор по ISO VG, SAE, DIN, API, ACEA, условиям температуры, нагрузки и среды.",
-          "en": "Selection by ISO VG, SAE, DIN, API, ACEA, temperature, load and operating environment.",
-          "tr": "ISO VG, SAE, DIN, API, ACEA, sıcaklık, yük ve çalışma ortamına göre seçim."
-        }
-      ],
-      [
-        {
-          "ru": "Документирование",
-          "en": "Documentation",
-          "tr": "Dokümantasyon"
-        },
-        {
-          "ru": "Каждая карточка продукта содержит область применения, стандарты, свойства и ссылку на TDS.",
-          "en": "Each product card contains application area, standards, properties and a link to the TDS.",
-          "tr": "Her ürün kartında uygulama alanı, standartlar, özellikler ve TDS bağlantısı bulunur."
+          "ru": "Сопоставьте требования руководства с вязкостью и спецификациями в техническом листе продукта.",
+          "en": "Compare the manual’s requirements with the viscosity and specifications on the product data sheet.",
+          "tr": "Kılavuzdaki gereksinimleri ürünün teknik föyündeki viskozite ve şartnamelerle karşılaştırın."
         }
       ]
     ]
   },
   "history": {
     "title": {
-      "ru": "История",
-      "en": "History",
-      "tr": "Tarihçe"
+      "ru": "История BREXOR",
+      "en": "The BREXOR story",
+      "tr": "BREXOR’un hikâyesi"
     },
     "lead": {
-      "ru": "Раздел подготовлен для развития истории бренда, рынков присутствия и продуктовых линеек.",
-      "en": "This section is prepared for brand history, markets and product lines.",
-      "tr": "Bu bölüm marka geçmişi, pazarlar ve ürün gamları için hazırlanmıştır."
+      "ru": "В основе линейки BREXOR — промышленные масла. Сегодня в каталоге рядом с ними представлены пластичные смазки и охлаждающие жидкости.",
+      "en": "Industrial oils are at the heart of the BREXOR range. Today the catalogue also includes greases and coolants.",
+      "tr": "BREXOR ürün gamının temelinde endüstriyel yağlar var. Bugün katalogda gresler ve soğutma sıvıları da yer alıyor."
     },
+    "image": "/assets/images/company/history.webp",
     "sections": [
       [
         {
-          "ru": "Старт",
-          "en": "Start",
-          "tr": "Başlangıç"
+          "ru": "Промышленная линейка",
+          "en": "Industrial range",
+          "tr": "Endüstriyel ürünler"
         },
         {
-          "ru": "Формирование промышленной линейки Brexor.",
-          "en": "Formation of the Brexor industrial product line.",
-          "tr": "Brexor endüstriyel ürün gamının oluşturulması."
+          "ru": "По редукторным и гидравлическим маслам хорошо видно, как меняется выбор продукта в зависимости от задачи.",
+          "en": "Gear and hydraulic oils illustrate how the application shapes the choice of lubricant.",
+          "tr": "Dişli ve hidrolik yağları, kullanım alanına göre ürün seçiminin nasıl değiştiğini gösterir."
         }
       ],
       [
         {
-          "ru": "Каталог",
-          "en": "Catalog",
-          "tr": "Katalog"
+          "ru": "Каталог сегодня",
+          "en": "The catalogue today",
+          "tr": "Bugünkü katalog"
         },
         {
-          "ru": "Расширение ассортимента по маслам, смазкам и охлаждающим жидкостям.",
-          "en": "Expansion of the range of oils, greases and coolants.",
-          "tr": "Yağlar, gresler ve soğutma sıvılarında ürün gamının genişletilmesi."
-        }
-      ],
-      [
-        {
-          "ru": "Партнеры",
-          "en": "Partners",
-          "tr": "Partnerler"
-        },
-        {
-          "ru": "Развитие дилерской сети и B2B-каналов продаж.",
-          "en": "Development of dealer network and B2B sales channels.",
-          "tr": "Bayi ağı ve B2B satış kanallarının geliştirilmesi."
+          "ru": "У каждого продукта есть своя карточка. В ней собраны назначение, варианты фасовки и технический лист.",
+          "en": "Each product has its own page with applications, pack sizes and a data sheet.",
+          "tr": "Her ürünün kullanım alanını, ambalaj seçeneklerini ve teknik föyünü içeren bir sayfası var."
         }
       ]
     ]
   },
   "production": {
     "title": {
-      "ru": "Производство",
-      "en": "Production",
-      "tr": "Üretim"
+      "ru": "Как производят смазочные материалы",
+      "en": "How lubricants are made",
+      "tr": "Yağlayıcılar nasıl üretilir?"
     },
     "lead": {
-      "ru": "Блендинг, фасовка, маркировка, контроль сырья и готовой продукции.",
-      "en": "Blending, packaging, labeling, raw material and finished product control.",
-      "tr": "Blending, ambalajlama, etiketleme, hammadde ve ürün kontrolü."
+      "ru": "Путь масла от рецептуры до бочки включает подбор компонентов, смешивание и фасовку. У каждого этапа своя задача.",
+      "en": "An oil goes through component selection, blending and filling before it reaches a drum. Each step serves a purpose.",
+      "tr": "Yağ, varile dolmadan önce bileşen seçimi, harmanlama ve dolum aşamalarından geçer. Her adımın ayrı bir amacı vardır."
     },
+    "image": "/assets/images/company/production.webp",
     "sections": [
       [
         {
-          "ru": "Сырье",
-          "en": "Raw materials",
-          "tr": "Hammadde"
+          "ru": "Почему важна рецептура",
+          "en": "Why formulation matters",
+          "tr": "Formül neden önemli?"
         },
         {
-          "ru": "Базовые масла, загустители и пакеты присадок подбираются под условия применения.",
-          "en": "Base oils, thickeners and additive packages are selected according to operating conditions.",
-          "tr": "Baz yağlar, kalınlaştırıcılar ve katkı paketleri uygulama koşullarına göre seçilir."
+          "ru": "Базовое масло и пакет присадок подбирают под назначение продукта. Для редуктора и гидравлической системы требования различаются.",
+          "en": "The base oil and additives are selected for the application. A gearbox and a hydraulic system have different requirements.",
+          "tr": "Baz yağ ve katkılar kullanım alanına göre seçilir. Redüktör ile hidrolik sistemin gereksinimleri farklıdır."
         }
       ],
       [
         {
-          "ru": "Блендинг",
-          "en": "Blending",
-          "tr": "Blending"
+          "ru": "Что указывает маркировка",
+          "en": "Reading the label",
+          "tr": "Etikette neler var?"
         },
         {
-          "ru": "Технологический процесс ориентирован на стабильность вязкости, однородность и повторяемость партии.",
-          "en": "The process is focused on viscosity stability, homogeneity and batch repeatability.",
-          "tr": "Proses; viskozite stabilitesi, homojenlik ve parti tekrarlanabilirliğine odaklanır."
-        }
-      ],
-      [
-        {
-          "ru": "Фасовка",
-          "en": "Packaging",
-          "tr": "Ambalaj"
-        },
-        {
-          "ru": "Канистры, ведра, картриджи, бочки и IBC по требованиям клиента.",
-          "en": "Canisters, pails, cartridges, drums and IBC according to customer requirements.",
-          "tr": "Müşteri taleplerine göre bidon, kova, kartuş, varil ve IBC ambalaj."
+          "ru": "При приёмке поставки сверьте название продукта, класс вязкости и номер партии с сопроводительными документами.",
+          "en": "On delivery, compare the product name, viscosity grade and batch number with the accompanying documents.",
+          "tr": "Teslimatta ürün adını, viskozite sınıfını ve parti numarasını sevk belgeleriyle karşılaştırın."
         }
       ]
     ]
   },
   "laboratory": {
     "title": {
-      "ru": "Лаборатория",
-      "en": "Laboratory",
-      "tr": "Laboratuvar"
+      "ru": "Что проверяет лаборатория",
+      "en": "What the laboratory measures",
+      "tr": "Laboratuvarda ne ölçülür?"
     },
     "lead": {
-      "ru": "Контроль вязкости, индекса вязкости, коррозии, деэмульгирующих, антипенных и трибологических свойств.",
-      "en": "Control of viscosity, viscosity index, corrosion, demulsibility, anti-foam and tribological properties.",
-      "tr": "Viskozite, viskozite indeksi, korozyon, demülsiyon, köpük önleme ve triboloji özelliklerinin kontrolü."
+      "ru": "Два масла могут выглядеть одинаково. Измерения помогают понять, чем они различаются и для какой задачи подходит каждое.",
+      "en": "Two oils can look identical. Measurements help explain how they differ and where each belongs.",
+      "tr": "İki yağ aynı görünebilir. Ölçümler aralarındaki farkı ve hangi işe uygun olduklarını gösterir."
     },
+    "image": "/assets/images/company/laboratory.webp",
     "sections": [
       [
         {
-          "ru": "Вязкость",
-          "en": "Viscosity",
-          "tr": "Viskozite"
+          "ru": "Вязкость при нагреве",
+          "en": "Viscosity and temperature",
+          "tr": "Sıcaklık ve viskozite"
         },
         {
-          "ru": "ISO VG, SAE J300/J306, кинематическая и динамическая вязкость.",
-          "en": "ISO VG, SAE J300/J306, kinematic and dynamic viscosity.",
-          "tr": "ISO VG, SAE J300/J306, kinematik ve dinamik viskozite."
+          "ru": "В техническом листе ищите температуру измерения. Числа вязкости можно сопоставлять, когда условия одинаковы.",
+          "en": "Look for the test temperature on the data sheet. Compare viscosity values measured under the same conditions.",
+          "tr": "Teknik föyde ölçüm sıcaklığına bakın. Viskozite değerlerini aynı koşullarda ölçüldüklerinde karşılaştırın."
         }
       ],
       [
         {
-          "ru": "Чистота",
-          "en": "Cleanliness",
-          "tr": "Temizlik"
+          "ru": "Чистота гидравлического масла",
+          "en": "Hydraulic oil cleanliness",
+          "tr": "Hidrolik yağın temizliği"
         },
         {
-          "ru": "Код ISO 4406 для гидравлических жидкостей и систем высокой чувствительности.",
-          "en": "ISO 4406 code for hydraulic fluids and highly sensitive systems.",
-          "tr": "Hidrolik sıvılar ve yüksek hassasiyetli sistemler için ISO 4406 kodu."
-        }
-      ],
-      [
-        {
-          "ru": "Трибология",
-          "en": "Tribology",
-          "tr": "Triboloji"
-        },
-        {
-          "ru": "FZG, четырехшариковый тест, нагрузка сваривания и диаметр пятна износа.",
-          "en": "FZG, four-ball test, weld load and wear scar diameter.",
-          "tr": "FZG, dört bilya testi, kaynak yükü ve aşınma izi çapı."
+          "ru": "Код ISO 4406 описывает содержание частиц. Его сопоставляют с требованиями конкретной гидравлической системы.",
+          "en": "The ISO 4406 code describes particle contamination. Compare it with the requirements of the hydraulic system.",
+          "tr": "ISO 4406 kodu parçacık kirliliğini tanımlar. Kodu ilgili hidrolik sistemin gereksinimleriyle karşılaştırın."
         }
       ]
     ]
   },
   "trusted": {
     "title": {
-      "ru": "Нам доверяют",
-      "en": "Trusted by",
-      "tr": "Referanslar"
+      "ru": "С кем мы работаем",
+      "en": "Who we work with",
+      "tr": "Kimlerle çalışıyoruz?"
     },
     "lead": {
-      "ru": "Раздел для отраслей, дилеров, сервисных центров и реализованных поставок.",
-      "en": "A section for industries, dealers, service centers and completed supplies.",
-      "tr": "Sektörler, bayiler, servisler ve tamamlanan teslimatlar için bölüm."
+      "ru": "У механика, начальника автопарка и дилера разные вопросы к одному продукту. Расскажите, какую задачу решаете вы.",
+      "en": "A mechanic, a fleet manager and a distributor ask different questions about the same product. Tell us what matters to you.",
+      "tr": "Bir teknisyen, filo yöneticisi ve bayi aynı ürün hakkında farklı sorular sorar. Sizin için neyin önemli olduğunu anlatın."
     },
+    "image": "/assets/images/company/trusted.webp",
     "sections": [
       [
         {
-          "ru": "Отрасли",
-          "en": "Industries",
-          "tr": "Sektörler"
+          "ru": "Сервис и эксплуатация",
+          "en": "Service and maintenance",
+          "tr": "Servis ve bakım"
         },
         {
-          "ru": "Добыча, строительство, транспорт, сельское хозяйство, судовые и промышленные предприятия.",
-          "en": "Mining, construction, transport, agriculture, marine and industrial companies.",
-          "tr": "Madencilik, inşaat, taşımacılık, tarım, denizcilik ve endüstriyel işletmeler."
+          "ru": "Для подбора укажите узел, режим работы и требования изготовителя техники.",
+          "en": "For a selection enquiry, tell us about the component, duty cycle and equipment maker’s requirements.",
+          "tr": "Ürün seçimi için parçayı, çalışma düzenini ve ekipman üreticisinin gereksinimlerini belirtin."
         }
       ],
       [
         {
-          "ru": "Партнеры",
-          "en": "Partners",
-          "tr": "Partnerler"
+          "ru": "Закупки и дилеры",
+          "en": "Purchasing and distribution",
+          "tr": "Satın alma ve bayiler"
         },
         {
-          "ru": "Дилеры, сервисные центры и B2B-дистрибьюторы.",
-          "en": "Dealers, service centers and B2B distributors.",
-          "tr": "Bayiler, servis merkezleri ve B2B distribütörler."
-        }
-      ],
-      [
-        {
-          "ru": "Кейсы",
-          "en": "Cases",
-          "tr": "Vakalar"
-        },
-        {
-          "ru": "Можно добавлять фото клиентов, отзывы и результаты применения через админ-панель.",
-          "en": "Client photos, reviews and application results can be added through the admin panel.",
-          "tr": "Müşteri fotoğrafları, yorumlar ve kullanım sonuçları admin panelinden eklenebilir."
+          "ru": "Для предложения по поставке укажите регион, нужную фасовку и плановый объём.",
+          "en": "For a supply quotation, include your region, pack size and expected volume.",
+          "tr": "Tedarik teklifi için bölgenizi, ambalajı ve planlanan miktarı paylaşın."
         }
       ]
     ]
   },
   "vacancies": {
     "title": {
-      "ru": "Вакансии",
-      "en": "Careers",
-      "tr": "Kariyer"
+      "ru": "Работа в BREXOR",
+      "en": "Careers at BREXOR",
+      "tr": "BREXOR’da kariyer"
     },
     "lead": {
-      "ru": "Раздел для публикации вакансий, требований и контактов HR.",
-      "en": "A section for vacancies, requirements and HR contacts.",
-      "tr": "Açık pozisyonlar, şartlar ve İK iletişimi için bölüm."
+      "ru": "Если вы знаете промышленную технику или умеете объяснять сложные продукты покупателям, расскажите нам о своём опыте.",
+      "en": "If you know industrial equipment or enjoy explaining technical products to buyers, tell us about your experience.",
+      "tr": "Endüstriyel ekipmanı tanıyor veya teknik ürünleri müşterilere anlatmayı seviyorsanız deneyiminizi paylaşın."
     },
+    "image": "/assets/images/company/vacancies.webp",
     "sections": [
       [
         {
-          "ru": "Продажи",
-          "en": "Sales",
-          "tr": "Satış"
+          "ru": "Ваше направление",
+          "en": "Your area of interest",
+          "tr": "İlgi alanınız"
         },
         {
-          "ru": "Менеджеры B2B-продаж и региональные представители.",
-          "en": "B2B sales managers and regional representatives.",
-          "tr": "B2B satış yöneticileri ve bölge temsilcileri."
+          "ru": "Укажите, что вам ближе — технический подбор, работа с дилерами или подготовка материалов для каталога.",
+          "en": "Tell us whether you prefer technical selection, dealer relations or preparing product information.",
+          "tr": "Teknik ürün seçimi, bayi ilişkileri veya katalog içeriğinden hangisiyle ilgilendiğinizi belirtin."
         }
       ],
       [
         {
-          "ru": "Техника",
-          "en": "Technical",
-          "tr": "Teknik"
+          "ru": "Как представиться",
+          "en": "Introduce yourself",
+          "tr": "Kendinizi tanıtın"
         },
         {
-          "ru": "Технические специалисты по подбору смазочных материалов.",
-          "en": "Technical specialists for lubricant selection.",
-          "tr": "Yağlayıcı seçimi konusunda teknik uzmanlar."
-        }
-      ],
-      [
-        {
-          "ru": "Маркетинг",
-          "en": "Marketing",
-          "tr": "Pazarlama"
-        },
-        {
-          "ru": "Контент, каталоги, фото и дилерские материалы.",
-          "en": "Content, catalogs, photos and dealer materials.",
-          "tr": "İçerik, kataloglar, fotoğraflar ve bayi materyalleri."
+          "ru": "Оставьте контакты и опишите один проект, за который отвечали лично. Укажите город и желаемую роль.",
+          "en": "Leave your contact details and describe a project you personally handled. Include your city and preferred role.",
+          "tr": "İletişim bilgilerinizi, şehrinizi, istediğiniz görevi ve sorumluluğunu üstlendiğiniz bir projeyi yazın."
         }
       ]
     ]
   },
   "reviews": {
     "title": {
-      "ru": "Отзывы",
-      "en": "Reviews",
-      "tr": "Yorumlar"
+      "ru": "Опыт эксплуатации",
+      "en": "Experiences from the field",
+      "tr": "Sahadan deneyimler"
     },
     "lead": {
-      "ru": "Отзывы клиентов, дилеров и сервисных партнеров.",
-      "en": "Customer, dealer and service partner reviews.",
-      "tr": "Müşteri, bayi ve servis partneri yorumları."
+      "ru": "Как масло показало себя на вашей технике? Особенно интересны наблюдения, которые помогут другому механику в похожих условиях.",
+      "en": "How did the lubricant perform on your equipment? Share an observation that could help another mechanic in similar conditions.",
+      "tr": "Yağ ekipmanınızda nasıl performans gösterdi? Benzer koşullarda çalışan bir teknisyene yardımcı olacak gözleminizi paylaşın."
     },
+    "image": "/assets/images/company/reviews.webp",
     "sections": [
       [
         {
-          "ru": "Сервис",
-          "en": "Service",
-          "tr": "Servis"
+          "ru": "Опишите условия",
+          "en": "Describe the conditions",
+          "tr": "Koşulları anlatın"
         },
         {
-          "ru": "Публикуйте отзывы после проверки администратором.",
-          "en": "Publish reviews after administrator approval.",
-          "tr": "Yorumları yönetici onayından sonra yayınlayın."
+          "ru": "Назовите продукт, модель оборудования и наработку. Так читателю будет понятен контекст.",
+          "en": "Name the product, equipment model and operating hours so the reader can understand the context.",
+          "tr": "Okurun koşulları anlaması için ürünü, ekipman modelini ve çalışma saatini yazın."
         }
       ],
       [
         {
-          "ru": "Фото",
-          "en": "Photos",
-          "tr": "Fotoğraf"
+          "ru": "Поделитесь наблюдением",
+          "en": "Share an observation",
+          "tr": "Gözleminizi paylaşın"
         },
         {
-          "ru": "Добавляйте фотографии продукции в работе.",
-          "en": "Add photos of products in operation.",
-          "tr": "Ürünlerin kullanım fotoğraflarını ekleyin."
-        }
-      ],
-      [
-        {
-          "ru": "Результат",
-          "en": "Result",
-          "tr": "Sonuç"
-        },
-        {
-          "ru": "Описывайте снижение износа, стабильность работы и интервалы замены.",
-          "en": "Describe wear reduction, stable operation and replacement intervals.",
-          "tr": "Aşınma azalması, çalışma stabilitesi ve değişim aralıklarını açıklayın."
+          "ru": "Что вы заметили при обслуживании или замене масла? Если делали анализ, укажите, какие показатели сравнивали.",
+          "en": "What did you notice during servicing or an oil change? If you tested the oil, tell us which values you compared.",
+          "tr": "Bakım veya yağ değişimi sırasında ne fark ettiniz? Yağı analiz ettiyseniz hangi değerleri karşılaştırdığınızı belirtin."
         }
       ]
     ]
@@ -979,6 +866,20 @@ const BrexorPages=(()=>{
         }
       ]
     ]
+  },
+  "downloads": {
+    "title": {
+      "ru": "Документы BREXOR",
+      "en": "BREXOR documents",
+      "tr": "BREXOR belgeleri"
+    },
+    "lead": {
+      "ru": "Ищете характеристики конкретного масла? Введите название продукта. Для закупки и обучения ниже собраны также каталоги и материалы компании.",
+      "en": "Looking for an oil’s specifications? Search by product name. You can also find catalogues and materials for purchasing and training below.",
+      "tr": "Bir yağın özelliklerini mi arıyorsunuz? Ürün adıyla arayın. Aşağıda satın alma ve eğitim için kataloglar ve diğer belgeler de yer alıyor."
+    },
+    "image": "/assets/images/company/downloads.webp",
+    "sections": []
   }
 };
 
@@ -1027,7 +928,7 @@ const BrexorPages=(()=>{
     const title=p?heading+' | '+pick(cats[p.category]):heading+' | '+(path==='/dealer'?'MILA TRANSIT':brand);
     const desc=(p?[heading,pick(p.short)||pick(p.application)||pick(p.description),(p.viscosity||[]).join(', ')].filter(Boolean).join(' — '):pick(info?.lead)||heading+'. '+home+' BREXOR. '+tr('Подбор продукции, технические документы и запрос условий поставки.','Find products, technical documents and request supply terms.','Ürünleri ve teknik belgeleri inceleyin, tedarik koşullarını öğrenin.')).replace(/\s+/g,' ').trim();
     const description=desc.length>175?desc.slice(0,171).replace(/\s+\S*$/,'')+'…':desc;
-    const image=photo(p);
+    const image=info?.image || photo(p);
     let imageUrl='';
     try{if(image){const u=new URL(image,origin);if(/^https?:$/.test(u.protocol))imageUrl=u.href;}}catch{}
     const schema={'@context':'https://schema.org','@type':p?'Product':path==='/'?'Organization':cat||path==='/catalog'?'CollectionPage':'WebPage',name:path==='/'?'MILA TRANSIT':heading,url,description};

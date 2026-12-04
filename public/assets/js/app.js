@@ -222,9 +222,9 @@
     const greaseLinks = catIdsBySegment('grease').map(id => `<a href="/category/${encodeURIComponent(id)}" data-link>${esc(categoryLabel(id))}</a>`).join('');
     const coolantLinks = catIdsBySegment('coolant').map(id => `<a href="/category/${encodeURIComponent(id)}" data-link>${esc(categoryLabel(id))}</a>`).join('');
     return `<header class="site-header">
-      <div class="topbar"><div class="wrap topbar-in"><span>${esc(s.slogan || 'Industrial Lubricants')}</span><span>${esc(c.phone || '')}${c.email ? ' · '+esc(c.email) : ''}</span></div></div>
+      <div class="topbar"><div class="wrap topbar-in"><span>${/^industrial lubricants$/i.test((s.slogan || '').trim()) ? '' : esc(s.slogan || '')}</span><span>${esc(c.phone || '')}${c.email ? ' · '+esc(c.email) : ''}</span></div></div>
       <div class="wrap navrow">
-        <a class="brand" href="/" data-link><img src="${esc(s.logo || '/assets/images/logo-dark.webp')}" alt="Brexor"><b>INDUSTRIAL LUBRICANTS</b></a>
+        <a class="brand" href="/" data-link><img src="${esc(s.logo || '/assets/images/logo-dark.webp')}" alt="Brexor"></a>
         <nav class="main-nav" id="main-nav">
           <a class="bx-nav-catalog" href="/catalog" data-link>${tt('catalog')}</a>
           <a href="/analogs" data-link>${refTitle()}</a>
@@ -384,7 +384,7 @@
     const families = [['oil',tt('oils')],['grease',tt('greases')],['coolant',tt('coolants')]];
     $('#app').innerHTML = `<section class="bx-hero"><div class="wrap bx-stage">
       <img src="${esc(s.heroImage || '/assets/images/panther-hero.webp')}" alt="" fetchpriority="high">
-      <div class="bx-copy"><span class="bx-label">BREXOR / INDUSTRIAL LUBRICANTS</span>
+      <div class="bx-copy">
       <h1>${bxText('Промышленные масла и смазки','Industrial oils and greases','Endüstriyel yağlar ve gresler')}</h1>
       ${finder()}<div class="bx-links"><a href="/catalog" data-link>${tt('openCatalog')} →</a><a href="/analogs" data-link>${refTitle()} →</a><a href="/dealer" data-link>${dealerLabel()} →</a></div></div>
     </div></section>
@@ -516,7 +516,7 @@
       const values=Array.from(counts).sort(([a],[b])=>a.localeCompare(b,lang,{numeric:true})).map(([v,n])=>[v,v+' ('+n+')']);
       return fieldSelect(k,label,values,sp.get(k),tt('all'));
     }).join('');
-    $('#app').innerHTML=`<section class="bx-catalog"><div class="wrap"><span class="bx-label">BREXOR / INDUSTRIAL LUBRICANTS</span>
+    $('#app').innerHTML=`<section class="bx-catalog"><div class="wrap">
       <div class="bx-title"><h1>${tt('catalog')}</h1><a href="/analogs" data-link>${refTitle()} →</a></div>
       <form class="bx-picker" data-picker>${pickerInput(q,bxText('Название, аналог или стандарт','Product, equivalent or standard','Ürün, muadil veya standart'))}
       <div class="bx-facets">${fieldSelect('cat',tt('category'),categories,cat,tt('all'))}${facets}</div></form>
@@ -600,7 +600,7 @@
     let docs = (boot.documents || []).filter(d => d.public !== false);
     if (q) docs = docs.filter(d => matchQuery(docIndex(d), q));
     const groups = ['tds','sds','certificate','catalog','training','legal'];
-    $('#app').innerHTML = `${pageHero(tt('downloads'), tt('allDocs'))}<section class="section light"><div class="wrap"><form class="searchbar wide" data-doc-search><input name="q" value="${esc(q)}" placeholder="${esc(tt('searchPlaceholder'))}"><button>${tt('search')}</button></form><p class="note">${tt('tdsNote')}</p><div class="download-tabs">${groups.map(g => `<a href="/downloads?q=${encodeURIComponent(g)}" data-link>${esc(g.toUpperCase())}</a>`).join('')}</div><div class="doc-list">${docs.length ? docs.map(docRow).join('') : `<div class="empty">${tt('noDocs')}</div>`}</div></div></section>`;
+    $('#app').innerHTML = `${companyHero(INFO_PAGES.downloads)}<section class="section light"><div class="wrap"><form class="searchbar wide" data-doc-search><input name="q" value="${esc(q)}" placeholder="${esc(tt('searchPlaceholder'))}"><button>${tt('search')}</button></form><p class="note">${tt('tdsNote')}</p><div class="download-tabs">${groups.map(g => `<a href="/downloads?q=${encodeURIComponent(g)}" data-link>${esc(g.toUpperCase())}</a>`).join('')}</div><div class="doc-list">${docs.length ? docs.map(docRow).join('') : `<div class="empty">${tt('noDocs')}</div>`}</div></div></section>`;
     bindLinks();
     $('[data-doc-search]')?.addEventListener('submit', e => { e.preventDefault(); navTo('/downloads?' + params({ q:new FormData(e.currentTarget).get('q') || '' })); });
   }
@@ -644,7 +644,7 @@
         </div></article>`;
     };
     $('#app').innerHTML=`<section class="bx-catalog"><div class="wrap">
-      <span class="bx-label">BREXOR / INDUSTRIAL LUBRICANTS</span>
+      
       <div class="bx-title"><h1>${refTitle()}</h1><a data-link href="/catalog">${tt('catalog')} →</a></div>
       <form class="bx-picker bx-ref-picker" data-picker>
       ${fieldSelect('brand',bxText('Производитель','Manufacturer','Üretici'),brands.map(b=>[b,b]),brand,tt('all'))}
@@ -762,6 +762,10 @@
     bindLinks();
   }
 
+  function companyHero(page) {
+    return `<section class="page-hero"><div class="wrap company-hero"><div><h1>${esc(pick(page.title))}</h1><p>${esc(pick(page.lead))}</p></div><img src="${esc(page.image)}" width="414" height="414" alt=""></div></section>`;
+  }
+
   function renderSectionLanding(key) {
     const g = SECTION_GROUPS[key];
     if (!g) return render404();
@@ -772,10 +776,10 @@
       const href = slug === 'contacts' ? '/contacts' : slug === 'downloads' ? '/downloads' : '/' + slug;
       const t = page ? pick(page.title) : tt(slug);
       const lead = page ? pick(page.lead) : '';
-      return `<a class="section-card" href="${href}" data-link><span>BREXOR</span><h3>${esc(t)}</h3><p>${esc(lead)}</p></a>`;
+      return `<a class="section-card" href="${href}" data-link>${key === 'about' ? `<img class="company-tile" src="${esc(page.image)}" alt="" width="414" height="414" loading="lazy">` : '<span>BREXOR</span>'}<h3>${esc(t)}</h3><p>${esc(lead)}</p></a>`;
     }).join('');
     const body = key === 'contacts' ? `<div class="contact-layout mt"><div class="white-card"><h2>${tt('contacts')}</h2><p>${esc(boot.settings?.contact?.company || '')}</p><p>${esc(boot.settings?.contact?.phone || '')}</p><p>${esc(boot.settings?.contact?.address || '')}</p></div><div class="form-card"><h3>${tt('quickRequest')}</h3>${leadForm()}</div></div>` : `<div class="form-card mt"><h3>${tt('quickRequest')}</h3>${leadForm({ productName:title })}</div>`;
-    $('#app').innerHTML = `${pageHero(title, pick(g.lead))}<section class="section light"><div class="wrap"><div class="grid three">${cards}</div>${body}</div></section>`;
+    $('#app').innerHTML = `${key === 'about' ? companyHero(INFO_PAGES.about) : pageHero(title, pick(g.lead))}<section class="section light"><div class="wrap"><div class="grid three">${cards}</div>${body}</div></section>`;
     bindLinks();
   }
 
@@ -785,7 +789,7 @@
     setTitle(pick(p.title));
     const cards = (p.sections || []).map(([h,t]) => `<div class="info-card"><h3>${esc(pick(h))}</h3><p>${esc(pick(t))}</p></div>`).join('');
     const gallery = ['/assets/images/scene-industrial.webp','/assets/images/products-line.webp','/assets/images/gears-transmission.webp'].map(src => `<img src="${src}" alt="Brexor">`).join('');
-    $('#app').innerHTML = `${pageHero(pick(p.title), pick(p.lead))}<section class="section light"><div class="wrap split"><div><div class="grid three">${cards || `<div class="info-card"><h3>${esc(pick(p.title))}</h3><p>${esc(pick(p.lead))}</p></div>`}</div><div class="gallery mt">${gallery}</div></div><div class="form-card"><h3>${tt('quickRequest')}</h3>${leadForm({ productName:pick(p.title) })}</div></div></section>`;
+    $('#app').innerHTML = `${p.image ? companyHero(p) : pageHero(pick(p.title), pick(p.lead))}<section class="section light"><div class="wrap split"><div><div class="grid ${p.image ? 'company-copy' : 'three'}">${cards || `<div class="info-card"><h3>${esc(pick(p.title))}</h3><p>${esc(pick(p.lead))}</p></div>`}</div>${p.image ? '' : `<div class="gallery mt">${gallery}</div>`}</div><div class="form-card"><h3>${tt('quickRequest')}</h3>${leadForm({ productName:pick(p.title) })}</div></div></section>`;
     bindLinks();
   }
 
